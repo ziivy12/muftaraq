@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مفترق — أفلام أنت تقرر نهايتها</title>
+<meta name="description" content="فيلم تراه بعينيك وتقرر أنت ما يحدث فيه. كل قرار يفتح مشهدًا آخر ونهاية أخرى.">
+<meta name="theme-color" content="#070a10">
+<meta property="og:title" content="مفترق — أفلام أنت تقرر نهايتها">
+<meta property="og:description" content="تستيقظ في مطار فارغ. هاتفك يرنّ، والمتصل رقمك أنت.">
+<meta property="og:image" content="https://ziivy12.github.io/muftaraq/p/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="p/icon.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<main id="home"></main>
+<section id="play" hidden aria-label="الفيلم">
+  <canvas id="amb" width="36" height="64" aria-hidden="true"></canvas>
+  <div id="stage">
+    <video id="v0" playsinline webkit-playsinline preload="auto"></video>
+    <video id="v1" playsinline webkit-playsinline preload="auto"></video>
+    <div id="shade"></div>
+  </div>
+  <header id="bar"></header>
+  <p id="cap" aria-live="polite"></p>
+  <div id="ui"></div>
+  <div id="wait" hidden><i></i></div>
+</section>
+<dialog id="map" aria-label="خريطة القرارات"></dialog>
+<script type="module" src="js/app.js"></script>
+<noscript>يحتاج هذا الموقع إلى JavaScript.</noscript>
+</body>
+</html>
